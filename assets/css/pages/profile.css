@@ -1,0 +1,248 @@
+body{
+    background:#f7f9fc;
+    font-family:'Segoe UI',sans-serif;
+    color:#0f172a;
+}
+
+.public-profile-page{
+    max-width:1200px;
+    margin:0 auto;
+    padding:25px;
+}
+
+.report-wrapper{
+    display:flex;
+    justify-content:flex-end;
+    margin-bottom:15px;
+}
+
+.btn-report{
+    background:#ef1b1b;
+    color:white;
+    border:none;
+    border-radius:18px;
+    padding:14px 55px;
+    font-weight:800;
+}
+
+.profile-card,
+.preferences-card{
+    background:white;
+    border-radius:16px;
+    padding:30px;
+    box-shadow:0 4px 15px rgba(0,0,0,.05);
+    margin-bottom:25px;
+}
+
+.profile-header{
+    display:flex;
+    gap:40px;
+    align-items:flex-start;
+}
+
+.profile-photo-box img{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.profile-info{
+    padding-top:15px;
+}
+
+.profile-name-row{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.profile-name-row h1{
+    font-size:1.8rem;
+    font-weight:800;
+    margin:0;
+}
+
+.verified-badge{
+    background:#dcfce7;
+    color:#16a34a;
+    padding:6px 12px;
+    border-radius:14px;
+    font-size:.8rem;
+    font-weight:800;
+}
+
+.dni-text{
+    color:#475569;
+    font-weight:600;
+    margin:12px 0 18px;
+}
+
+.profile-meta{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+    color:#64748b;
+    font-weight:600;
+    margin-bottom:18px;
+}
+
+.profile-description{
+    max-width:750px;
+    color:#334155;
+    line-height:1.6;
+}
+
+.section-title{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.section-title h2{
+    margin:0;
+    font-size:1.4rem;
+    font-weight:800;
+}
+
+.preference-box{
+    border:1px solid #e5e7eb;
+    border-radius:14px;
+    padding:25px;
+    min-height:300px;
+}
+
+.preference-box h3{
+    font-size:1.1rem;
+    font-weight:800;
+    margin-bottom:18px;
+}
+
+.preference-box ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.preference-box li{
+    margin-bottom:12px;
+    color:#334155;
+    font-weight:500;
+}
+
+.preference-box li::before{
+    margin-right:10px;
+    font-weight:800;
+}
+
+.positive h3,
+.positive li::before{
+    color:#22c55e;
+}
+
+.positive li::before{
+    content:"✓";
+}
+
+.negative h3,
+.negative li::before{
+    color:#ef4444;
+}
+
+.negative li::before{
+    content:"✕";
+}
+
+/* MODAL */
+
+.report-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.55);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:2000;
+}
+
+.report-modal{
+    width:100%;
+    max-width:560px;
+    background:white;
+    padding:20px;
+    border-radius:6px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.reported-user{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.reported-user img{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.reported-user h3{
+    font-size:1.3rem;
+    font-weight:800;
+    margin:0;
+}
+
+.reported-user p{
+    margin:4px 0 0;
+    color:#64748b;
+    font-weight:600;
+}
+
+.report-modal label{
+    font-weight:700;
+    margin-bottom:6px;
+}
+
+.report-date{
+    border-top:1px solid #e5e7eb;
+    border-bottom:1px solid #e5e7eb;
+    padding:12px 0;
+    margin-bottom:20px;
+    color:#475569;
+    font-weight:600;
+}
+
+.btn-send-report{
+    display:block;
+    width:260px;
+    margin:0 auto 10px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    padding:12px;
+    border-radius:4px;
+    font-weight:800;
+}
+
+.btn-cancel-report{
+    display:block;
+    margin:0 auto;
+    background:transparent;
+    border:none;
+    color:#64748b;
+    font-weight:700;
+}
+
+@media(max-width:768px){
+    .profile-header{
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+    }
+
+    .profile-meta{
+        justify-content:center;
+    }
+}

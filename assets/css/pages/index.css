@@ -1,0 +1,133 @@
+body{
+    background:#f7f9fc;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.hero-section{
+    max-width:1200px;
+    height:280px;
+    margin:25px auto;
+    border-radius:14px;
+    overflow:hidden;
+    position:relative;
+}
+
+.hero-section img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    filter:brightness(.75);
+}
+
+.hero-text{
+    position:absolute;
+    inset:0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-align:center;
+}
+
+.hero-text h1{
+    font-size:3rem;
+    font-weight:800;
+}
+
+.hero-text p{
+    font-size:2rem;
+    font-weight:700;
+}
+
+.landing-content{
+    max-width:1200px;
+    margin:0 auto 60px;
+    display:grid;
+    grid-template-columns:230px 1fr;
+    gap:30px;
+    padding:0 20px;
+}
+
+.filters-card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 14px rgba(0,0,0,.06);
+    height:max-content;
+}
+
+.filter-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:18px;
+}
+
+.filter-header h3{
+    font-size:1.1rem;
+    font-weight:800;
+}
+
+.filter-header button{
+    border:none;
+    background:transparent;
+    color:#ef4444;
+    font-size:.8rem;
+    font-weight:700;
+}
+
+.filters-card label{
+    font-weight:700;
+    font-size:.9rem;
+}
+
+.price-values{
+    display:flex;
+    justify-content:space-between;
+    font-size:.8rem;
+    color:#64748b;
+}
+
+.services-filter{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    margin-top:10px;
+}
+
+.services-filter label{
+    font-size:.85rem;
+    font-weight:600;
+}
+
+.btn-apply{
+    width:100%;
+    margin-top:25px;
+    border:none;
+    background:#0057e7;
+    color:white;
+    padding:12px;
+    border-radius:8px;
+    font-weight:800;
+}
+
+.rooms-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+@media(max-width:900px){
+    .landing-content{
+        grid-template-columns:1fr;
+    }
+
+    .hero-text h1{
+        font-size:2rem;
+    }
+
+    .hero-text p{
+        font-size:1.4rem;
+    }
+}

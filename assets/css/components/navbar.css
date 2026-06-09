@@ -1,0 +1,142 @@
+.navbar-findaroomie{
+
+    background:#ffffff;
+    height:80px;
+    border-bottom:1px solid #e5e7eb;
+    box-shadow:0 2px 10px rgba(0,0,0,.03);
+    
+}
+
+.logo-findaroomie{
+
+    font-size:1.8rem;
+
+    font-weight:800;
+
+    color:#0f172a;
+
+    text-decoration:none;
+}
+
+.logo-findaroomie span{
+
+    color:#2563eb;
+}
+
+.navbar-nav{
+    
+
+    margin-right: 30px;
+}
+
+.nav-link{
+
+    margin-left: 10px;
+    font-weight:600;
+
+    color:#1e293b !important;
+
+    transition:.3s;
+    
+}
+
+.nav-link:hover{
+
+    color:#2563eb !important;
+}
+
+.navbar-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:30px;
+}
+
+.notification-btn{
+
+    position:relative;
+
+    color:#1e293b;
+
+    font-size:1.3rem;
+
+    text-decoration:none;
+}
+
+.notification-badge{
+
+    position:absolute;
+
+    top:-8px;
+
+    right:-10px;
+
+    background:#ff5b2e;
+
+    color:white;
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    font-size:.7rem;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+}
+
+.btn-login{
+
+    padding:10px 25px;
+
+    border:1px solid #2563eb;
+
+    border-radius:10px;
+
+    color:#2563eb;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.btn-login:hover{
+
+    background:#2563eb;
+
+    color:white;
+}
+
+.btn-register{
+
+    padding:10px 25px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.btn-register:hover{
+
+    background:#1d4ed8;
+
+    color:white;
+}
+

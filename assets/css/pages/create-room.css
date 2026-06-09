@@ -1,0 +1,106 @@
+body{
+    background:#f5f7fb;
+}
+
+.page-header h1{
+    font-weight:700;
+}
+
+.page-header p{
+    color:#6b7280;
+}
+
+.card-section{
+
+    background:#fff;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.05);
+}
+
+.section-subtitle{
+
+    color:#6b7280;
+
+    margin-bottom:20px;
+}
+
+.photo-grid{
+
+    display:flex;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+}
+
+.photo-preview{
+
+    width:180px;
+
+    height:130px;
+
+    border-radius:12px;
+
+    overflow:hidden;
+}
+
+.photo-preview img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+}
+
+.upload-photo{
+
+    width:180px;
+
+    height:130px;
+
+    border:2px dashed #cbd5e1;
+
+    border-radius:12px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+}
+
+.upload-photo i{
+
+    font-size:2rem;
+
+    color:#2563eb;
+}
+
+.services{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+}
+
+.publish-btn{
+
+    width:250px;
+
+    height:50px;
+
+    font-weight:600;
+}

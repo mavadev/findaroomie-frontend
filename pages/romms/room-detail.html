@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Habitación | FINDAROOMIE</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/components/navbar-user.css">
+    <link rel="stylesheet" href="../../assets/css/pages/room-detail.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div id="navbar-user-container"></div>
+
+    <main class="room-detail-page">
+
+        <section class="owner-summary">
+            <img src="../../assets/img/users/user-demo.jpg" alt="Anunciante">
+
+            <div>
+                <h3>María González</h3>
+                <p>
+                    22 años
+                    <span class="owner-verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verificado
+                    </span>
+                </p>
+            </div>
+        </section>
+
+        <section class="room-card">
+
+            <div class="room-main-image">
+                <img id="mainRoomImage" src="../../assets/img/rooms/room-1.jpg" alt="Imagen principal">
+            </div>
+
+            <div class="room-info">
+
+                <div class="room-title-row">
+                    <h1>Habitación en Roma Norte</h1>
+
+                    <span class="room-verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verificado
+                    </span>
+                </div>
+
+                <div class="room-location">
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Distrito: <strong>San Martín de Porres</strong>
+                    </span>
+
+                    <span>
+                        <i class="fa-regular fa-map"></i>
+                        Dirección: Mz F1 L13 Calle Las Rosas 123
+                    </span>
+                </div>
+
+                <div class="room-features">
+                    <span>
+                        <i class="fa-solid fa-bed"></i>
+                        1 habitación
+                    </span>
+
+                    <span>•</span>
+
+                    <span>
+                        <i class="fa-solid fa-bath"></i>
+                        1 baño
+                    </span>
+
+                    <span>
+                        <i class="fa-regular fa-square"></i>
+                        200 m2
+                    </span>
+                </div>
+
+                <p class="room-description">
+                    Habitación amueblada con cama matrimonial, clóset amplio y ventana con luz natural.
+                    En departamento compartido en una zona segura y céntrica.
+                </p>
+
+                <div class="service-list">
+                    <span><i class="fa-solid fa-wifi"></i> WiFi</span>
+                    <span><i class="fa-regular fa-lightbulb"></i> Luz</span>
+                    <span><i class="fa-solid fa-droplet"></i> Agua</span>
+                    <span><i class="fa-solid fa-fire-flame-simple"></i> Gas</span>
+                </div>
+
+                <div class="price-row">
+                    <h2>$6,500 MXN / mes</h2>
+                </div>
+
+                <div class="thumbnail-list">
+                    <img src="../../assets/img/rooms/room-1.jpg" alt="Foto habitación">
+                    <img src="../../assets/img/rooms/room-2.jpg" alt="Foto habitación">
+                    <img src="../../assets/img/rooms/room-3.jpg" alt="Foto habitación">
+                    <img src="../../assets/img/rooms/room-4.jpg" alt="Foto habitación">
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="rules-card">
+
+            <div class="rules-content">
+
+                <h2>
+                    <i class="fa-solid fa-puzzle-piece"></i>
+                    Reglas de convivencia
+                </h2>
+
+                <hr>
+
+                <p>
+                    Estas reglas ayudan a mantener un ambiente respetuoso y ordenado entre los roommates.
+                </p>
+
+                <ul>
+                    <li><strong>Horarios:</strong> No hacer ruido después de las 11:00 p.m. y respetar los horarios de descanso.</li>
+                    <li><strong>Uso de espacios comunes:</strong> Mantener la cocina y el baño limpios después de usarlos.</li>
+                    <li><strong>Visitas:</strong> Avisar previamente si se recibirán visitas. No se permiten fiestas frecuentes.</li>
+                    <li><strong>Hábitos personales:</strong> No fumar dentro del departamento ni consumir alcohol en exceso.</li>
+                    <li><strong>Mascotas:</strong> Solo se permiten si el anunciante lo indica y deben cuidarse adecuadamente.</li>
+                    <li><strong>Responsabilidad compartida:</strong> Contribuir al pago puntual de servicios y limpieza semanal.</li>
+                </ul>
+
+            </div>
+
+            <div class="request-box">
+                <button id="requestButton" class="btn-request">
+                    INICIAR SOLICITUD DE CONTACTO
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="../../assets/js/components/navbar-user.js"></script>
+    <script src="../../assets/js/pages/room-detail.js"></script>
+
+</body>
+</html>
