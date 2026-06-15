@@ -1,0 +1,31 @@
+.room-card,
+.feature-card,
+.summary-card,
+.sidebar-card,
+.detail-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.room-card,
+.feature-card {
+  padding: 1.5rem;
+}
+
+.room-card h3,
+.feature-card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.room-card p,
+.feature-card p {
+  color: var(--color-text-muted);
+}
+
+.room-card .price {
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
