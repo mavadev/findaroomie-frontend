@@ -1,0 +1,130 @@
+body {
+	background: #f5f7fb !important;
+	font-family: 'Segoe UI', sans-serif;
+	color: #0f172a;
+}
+
+main.container {
+	max-width: 1150px;
+}
+
+.my-rooms-header {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 22px;
+	padding: 26px 28px;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.my-rooms-header h1 {
+	font-weight: 800;
+	color: #0f172a;
+}
+
+.my-rooms-header p {
+	margin: 6px 0 0;
+	color: #64748b;
+	font-size: 0.95rem;
+}
+
+.my-rooms-header .btn {
+	border-radius: 12px;
+	font-weight: 700;
+	padding: 11px 16px;
+}
+
+#myRoomsLoading,
+#myRoomsEmpty {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 20px;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+#myRoomsEmpty i {
+	color: #2563eb;
+}
+
+#myRoomsEmpty p {
+	font-weight: 600;
+	color: #64748b;
+}
+
+#myRoomsEmpty .btn {
+	border-radius: 12px;
+	font-weight: 700;
+}
+
+#myRoomsError {
+	border-radius: 14px;
+	font-weight: 600;
+}
+
+#myRoomsContainer .card {
+	border: 1px solid #e2e8f0;
+	border-radius: 18px;
+	overflow: hidden;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06) !important;
+	transition: 0.2s ease;
+}
+
+#myRoomsContainer .card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 14px 32px rgba(15, 23, 42, 0.1) !important;
+}
+
+#myRoomsContainer .card-img-top {
+	height: 190px !important;
+	object-fit: cover;
+	background: #e2e8f0;
+}
+
+#myRoomsContainer .card-body {
+	padding: 18px;
+}
+
+#myRoomsContainer .card-title {
+	font-size: 1.05rem;
+	font-weight: 800;
+	line-height: 1.3;
+	color: #0f172a;
+	margin-bottom: 10px;
+}
+
+#myRoomsContainer .text-muted {
+	font-size: 0.9rem;
+	font-weight: 600;
+	color: #64748b !important;
+}
+
+#myRoomsContainer .fw-bold {
+	color: #2563eb;
+	font-size: 1.05rem;
+}
+
+#myRoomsContainer .badge {
+	border-radius: 999px;
+	padding: 7px 10px;
+	font-weight: 700;
+}
+
+#myRoomsContainer .btn {
+	border-radius: 11px;
+	font-weight: 700;
+	padding: 9px 12px;
+}
+
+@media (max-width: 768px) {
+	.my-rooms-header {
+		padding: 22px;
+		border-radius: 18px;
+	}
+
+	.my-rooms-header .btn {
+		width: 100%;
+	}
+
+	#myRoomsContainer .card-img-top {
+		height: 210px !important;
+	}
+}

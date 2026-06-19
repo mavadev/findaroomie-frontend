@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0" />
+		<title>Mi Anuncio | FINDAROOMIE</title>
+
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+			rel="stylesheet" />
+		<link
+			rel="stylesheet"
+			href="/assets/css/components/navbar.css" />
+		<link
+			rel="stylesheet"
+			href="/assets/css/pages/rooms/edit-room.css" />
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+	</head>
+
+	<body>
+		<div id="navbar-container"></div>
+
+		<main class="edit-room-page">
+			<h1>Mi Anuncio</h1>
+			<p class="subtitle">Administra tu publicación y revisa a las personas interesadas.</p>
+
+			<section class="room-card">
+				<div class="room-image-container">
+					<img
+						id="mainRoomImage"
+						class="room-main-img"
+						src=""
+						alt="Habitación" />
+					<div
+						id="thumbnailList"
+						class="thumbnail-list"></div>
+				</div>
+
+				<div class="room-info">
+					<div class="title-row">
+						<h2 id="roomTitleText">Cargando...</h2>
+						<span
+							class="verified-badge"
+							style="display: none">
+							<i class="fa-solid fa-circle-check"></i>
+							Verificado
+						</span>
+					</div>
+
+					<p class="location">
+						Distrito: <span id="districtText">—</span> | Dirección:
+						<span id="addressText">—</span>
+					</p>
+
+					<p class="features">
+						<span id="bedroomsText">—</span> · <span id="bathroomsText">—</span> ·
+						<span id="areaText">—</span>
+					</p>
+
+					<p
+						id="descriptionText"
+						class="description">
+						—
+					</p>
+
+					<div
+						id="servicesText"
+						class="services"></div>
+
+					<h3 id="priceText">—</h3>
+				</div>
+
+				<div class="owner-actions">
+					<button
+						id="btnEditRoom"
+						class="btn-edit-room"
+						type="button">
+						<i class="fa-solid fa-pen-to-square"></i>
+						Editar anuncio
+					</button>
+
+					<button
+						id="btnDeleteRoom"
+						class="btn-delete-room"
+						type="button">
+						<i class="fa-solid fa-trash"></i>
+						Eliminar anuncio
+					</button>
+				</div>
+			</section>
+
+			<section
+				id="editPanel"
+				class="edit-panel d-none">
+				<h2>Editar publicación</h2>
+
+				<form
+					id="editRoomForm"
+					novalidate>
+					<div class="row g-3">
+						<div class="col-md-6">
+							<label for="titleInput">Título</label>
+							<input
+								type="text"
+								id="titleInput"
+								class="form-control" />
+						</div>
+
+						<div class="col-md-6">
+							<label for="priceInput">Precio del alquiler (S/)</label>
+							<input
+								type="number"
+								id="priceInput"
+								min="0"
+								class="form-control" />
+						</div>
+
+						<div class="col-md-6">
+							<label for="districtInput">Distrito</label>
+							<select
+								id="districtInput"
+								class="form-select"></select>
+						</div>
+
+						<div class="col-md-6">
+							<label for="addressInput">Dirección exacta</label>
+							<input
+								type="text"
+								id="addressInput"
+								class="form-control" />
+						</div>
+
+						<div class="col-md-4">
+							<label for="bedroomsInput">N° Habitaciones</label>
+							<input
+								type="number"
+								id="bedroomsInput"
+								min="1"
+								class="form-control" />
+						</div>
+
+						<div class="col-md-4">
+							<label for="bathroomsInput">N° Baños</label>
+							<input
+								type="number"
+								id="bathroomsInput"
+								min="1"
+								class="form-control" />
+						</div>
+
+						<div class="col-md-4">
+							<label for="areaInput">Área m² <small class="text-muted">(opcional)</small></label>
+							<input
+								type="number"
+								id="areaInput"
+								min="0"
+								class="form-control" />
+						</div>
+
+						<div class="col-12">
+							<label for="descriptionInput">Descripción</label>
+							<textarea
+								id="descriptionInput"
+								rows="4"
+								class="form-control"></textarea>
+						</div>
+
+						<div class="col-md-6">
+							<label for="availabilityInput">Disponibilidad</label>
+							<select
+								id="availabilityInput"
+								class="form-select">
+								<option value="true">Disponible</option>
+								<option value="false">No disponible</option>
+							</select>
+						</div>
+
+						<div class="col-12">
+							<label
+								>Agregar imágenes <small class="text-muted">(se suman a las existentes, máx. 6 en total)</small></label
+							>
+
+							<div
+								id="editImagePreview"
+								class="edit-image-preview"></div>
+
+							<label class="add-image-box">
+								<i class="fa-regular fa-image"></i>
+								Agregar imágenes
+								<input
+									type="file"
+									id="imagesInput"
+									accept="image/*"
+									multiple
+									hidden />
+							</label>
+						</div>
+
+						<div class="col-12">
+							<label>Servicios incluidos</label>
+
+							<div class="services-checks">
+								<label
+									><input
+										type="checkbox"
+										value="internet" />
+									WiFi</label
+								>
+								<label
+									><input
+										type="checkbox"
+										value="electricity" />
+									Luz</label
+								>
+								<label
+									><input
+										type="checkbox"
+										value="water" />
+									Agua</label
+								>
+								<label
+									><input
+										type="checkbox"
+										value="gas" />
+									Gas</label
+								>
+								<label
+									><input
+										type="checkbox"
+										value="parking" />
+									Estacionamiento</label
+								>
+							</div>
+						</div>
+
+						<div class="col-12">
+							<label for="rulesInput">Reglas de convivencia <small class="text-muted">(una por línea)</small></label>
+							<textarea
+								id="rulesInput"
+								rows="5"
+								class="form-control"></textarea>
+						</div>
+					</div>
+
+					<div class="edit-actions">
+						<button
+							type="submit"
+							class="btn-save-room">
+							Guardar cambios
+						</button>
+						<button
+							type="button"
+							id="btnCancelEdit"
+							class="btn-cancel-room">
+							Cancelar
+						</button>
+					</div>
+				</form>
+			</section>
+
+			<section class="requests-card">
+				<div class="tabs">
+					<button
+						type="button"
+						id="tabDetails"
+						class="tab-btn active-tab">
+						Detalles
+					</button>
+					<button
+						type="button"
+						id="tabRequests"
+						class="tab-btn">
+						Solicitudes
+					</button>
+				</div>
+
+				<div
+					id="detailsContent"
+					class="details-content">
+					<h2>
+						<i class="fa-solid fa-puzzle-piece"></i>
+						Reglas de convivencia
+					</h2>
+
+					<hr />
+
+					<p>Estas reglas ayudan a mantener un ambiente respetuoso y ordenado entre los roommates.</p>
+
+					<ul id="rulesList"></ul>
+				</div>
+
+				<div
+					id="requestsContent"
+					class="requests-content d-none">
+					<div id="roomRequestsList">
+						<p class="text-muted text-center py-3">
+							<span class="spinner-border spinner-border-sm me-2"></span>Cargando solicitudes...
+						</p>
+					</div>
+				</div>
+			</section>
+
+			<section
+				class="edit-panel"
+				style="background: #fff; border-radius: 12px; padding: 24px; margin-top: 16px">
+				<div class="d-flex align-items-center gap-2 mb-3">
+					<i class="fa-solid fa-house-circle-check text-primary"></i>
+					<h2 class="h5 mb-0">Verificación de habitación</h2>
+				</div>
+				<div id="verificationSection">
+					<div class="text-center text-muted py-3">
+						<div class="spinner-border spinner-border-sm"></div>
+						Cargando...
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+		<script src="/assets/js/core/storage.js"></script>
+		<script src="/assets/js/core/api.js"></script>
+		<script src="/assets/js/core/auth.js"></script>
+		<script src="/assets/js/core/utils.js"></script>
+		<script src="/assets/js/core/validators.js"></script>
+		<script src="/assets/js/components/navbar.js"></script>
+		<script src="/assets/js/pages/edit-room.js"></script>
+	</body>
+</html>

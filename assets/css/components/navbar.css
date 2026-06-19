@@ -1,0 +1,280 @@
+.navbar-user {
+	width: 100%;
+	min-height: 78px;
+	background: #fff;
+	border-bottom: 1px solid #e5e7eb;
+	display: flex;
+	flex-direction: column;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+	position: relative;
+	z-index: 1000;
+}
+
+.navbar-user-container {
+	width: 100%;
+	max-width: 1300px;
+	margin: auto;
+	padding: 0 32px;
+	min-height: 78px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 24px;
+}
+
+.navbar-user-logo {
+	font-size: clamp(1.35rem, 3vw, 2rem);
+	font-weight: 900;
+	color: #0b57c7;
+	text-decoration: none;
+	letter-spacing: 0.5px;
+	white-space: nowrap;
+}
+
+.navbar-user-logo span {
+	color: #ff9f1c;
+	margin: 0 4px;
+}
+
+.navbar-user-links {
+	display: flex;
+	align-items: center;
+	gap: clamp(18px, 3vw, 55px);
+	margin-left: auto;
+	margin-right: 36px;
+}
+
+.navbar-user-links a {
+	text-decoration: none;
+	color: #0f172a;
+	font-weight: 700;
+	font-size: 0.98rem;
+	white-space: nowrap;
+}
+
+.navbar-user-links a:hover {
+	color: #2563eb;
+}
+
+.navbar-user-actions {
+	display: flex;
+	align-items: center;
+	gap: 18px;
+}
+
+.notification-user {
+	position: relative;
+	color: #334155;
+	font-size: 1.6rem;
+	text-decoration: none;
+}
+
+.notification-user span {
+	position: absolute;
+	top: -12px;
+	right: -10px;
+	background: #ff2d2d;
+	color: #fff;
+	width: 23px;
+	height: 23px;
+	border-radius: 50%;
+	font-size: 0.8rem;
+	font-weight: 700;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.profile-dropdown {
+	position: relative;
+}
+
+.profile-button {
+	border: none;
+	background: transparent;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	cursor: pointer;
+	padding: 0;
+}
+
+.profile-button img {
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+	object-fit: cover;
+	background: #e2e8f0;
+	border: 2px solid #eff6ff;
+}
+
+.profile-button i {
+	color: #0f172a;
+	font-size: 0.9rem;
+}
+
+.profile-menu {
+	position: absolute;
+	top: 64px;
+	right: 0;
+	width: 260px;
+	background: #fff;
+	border: 1px solid #e2e8f0;
+	border-radius: 16px;
+	box-shadow: 0 12px 30px rgba(15, 23, 42, 0.14);
+	padding: 12px;
+	display: none;
+	z-index: 1200;
+}
+
+.profile-menu.active {
+	display: block;
+}
+
+.profile-menu a,
+.profile-menu button {
+	width: 100%;
+	border: none;
+	background: transparent;
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	padding: 13px 10px;
+	font-size: 0.95rem;
+	font-weight: 700;
+	color: #1e293b;
+	text-decoration: none;
+	cursor: pointer;
+	border-radius: 10px;
+}
+
+.profile-menu a:hover,
+.profile-menu button:hover {
+	background: #f8fafc;
+	color: #2563eb;
+}
+
+.profile-menu i {
+	font-size: 1.1rem;
+	color: #334155;
+}
+
+.navbar-user-toggle {
+	display: none;
+	width: 42px;
+	height: 42px;
+	border: 1px solid #e2e8f0;
+	background: #ffffff;
+	border-radius: 12px;
+	color: #0f172a;
+	font-size: 1.1rem;
+	align-items: center;
+	justify-content: center;
+}
+
+.navbar-user-mobile-menu {
+	display: none;
+	width: 100%;
+	background: #ffffff;
+	border-top: 1px solid #e5e7eb;
+	padding: 10px 20px 16px;
+}
+
+.navbar-user-mobile-menu.active {
+	display: grid;
+	gap: 8px;
+}
+
+.navbar-user-mobile-menu a {
+	text-decoration: none;
+	color: #0f172a;
+	font-weight: 800;
+	padding: 12px 14px;
+	border-radius: 12px;
+	background: #f8fafc;
+}
+
+.navbar-user-mobile-menu a:hover {
+	background: #eff6ff;
+	color: #2563eb;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+	.navbar-user-links {
+		gap: 20px;
+		margin-right: 18px;
+	}
+
+	.navbar-user-links a {
+		font-size: 0.9rem;
+	}
+}
+
+@media (max-width: 900px) {
+	.navbar-user-container {
+		padding: 0 18px;
+	}
+
+	.navbar-user-links {
+		display: none;
+	}
+
+	.navbar-user-toggle {
+		display: inline-flex;
+	}
+
+	.profile-button img {
+		width: 44px;
+		height: 44px;
+	}
+
+	.profile-menu {
+		right: -52px;
+	}
+}
+
+@media (max-width: 480px) {
+	.navbar-user-container {
+		min-height: 70px;
+		gap: 12px;
+	}
+
+	.navbar-user {
+		min-height: 70px;
+	}
+
+	.navbar-user-logo {
+		font-size: 1.25rem;
+	}
+
+	.profile-button {
+		gap: 6px;
+	}
+
+	.profile-button img {
+		width: 40px;
+		height: 40px;
+	}
+
+	.profile-button i {
+		display: none;
+	}
+
+	.navbar-user-actions {
+		gap: 10px;
+	}
+
+	.profile-menu {
+		position: fixed;
+		top: 75px;
+		left: 14px;
+		right: 14px;
+		width: auto;
+	}
+
+	.navbar-user-mobile-menu {
+		padding: 10px 14px 16px;
+	}
+}

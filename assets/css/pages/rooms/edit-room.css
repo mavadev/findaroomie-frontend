@@ -1,0 +1,601 @@
+body {
+	background: #f5f7fb;
+	font-family: 'Segoe UI', sans-serif;
+	color: #0f172a;
+}
+
+.edit-room-page {
+	max-width: 1180px;
+	margin: 0 auto;
+	padding: 28px 20px 60px;
+}
+
+.edit-room-page > h1 {
+	font-weight: 900;
+	margin-bottom: 6px;
+}
+
+.subtitle {
+	color: #64748b;
+	font-weight: 600;
+	margin-bottom: 24px;
+}
+
+/* CARDS GENERALES */
+
+.room-card,
+.edit-panel,
+.requests-card {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 22px;
+	padding: 24px;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+	margin-bottom: 24px;
+}
+
+/* RESUMEN HABITACIÓN */
+
+.room-card {
+	display: grid;
+	grid-template-columns: minmax(260px, 340px) 1fr 190px;
+	gap: 28px;
+	align-items: center;
+}
+
+.room-image-container {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	min-width: 0;
+}
+
+.room-main-img {
+	width: 100%;
+	height: 255px;
+	object-fit: cover;
+	border-radius: 16px;
+	background: #e2e8f0;
+	display: block;
+}
+
+.thumbnail-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+	gap: 10px;
+}
+
+.thumbnail-list img {
+	width: 100%;
+	height: 62px;
+	object-fit: cover;
+	border-radius: 10px;
+	cursor: pointer;
+	border: 2px solid transparent;
+	transition: 0.2s ease;
+	background: #e2e8f0;
+}
+
+.thumbnail-list img:hover {
+	border-color: #2563eb;
+	transform: translateY(-2px);
+}
+
+.room-info {
+	min-width: 0;
+}
+
+.title-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+	margin-bottom: 10px;
+}
+
+.title-row h2 {
+	font-weight: 900;
+	margin: 0;
+	font-size: clamp(1.4rem, 2vw, 1.9rem);
+	line-height: 1.15;
+}
+
+.verified-badge {
+	background: #dcfce7;
+	color: #16a34a;
+	padding: 6px 10px;
+	border-radius: 999px;
+	font-size: 0.78rem;
+	font-weight: 800;
+}
+
+.location,
+.features,
+.availability {
+	color: #64748b;
+	font-weight: 700;
+	margin: 10px 0;
+	line-height: 1.5;
+}
+
+.availability strong {
+	color: #16a34a;
+}
+
+.description {
+	color: #334155;
+	font-weight: 500;
+	line-height: 1.6;
+	margin-top: 12px;
+}
+
+.services {
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+	margin: 18px 0;
+}
+
+.services span {
+	border: 1px solid #bfdbfe;
+	border-radius: 999px;
+	padding: 8px 14px;
+	color: #1d4ed8;
+	background: #eff6ff;
+	font-weight: 800;
+	font-size: 0.85rem;
+}
+
+.room-info h3 {
+	font-weight: 900;
+	color: #2563eb;
+	margin: 0;
+}
+
+/* ACCIONES */
+
+.owner-actions {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.btn-edit-room,
+.btn-delete-room {
+	width: 100%;
+	padding: 12px 14px;
+	border-radius: 12px;
+	font-weight: 800;
+	background: #ffffff;
+	transition: 0.2s ease;
+}
+
+.btn-edit-room {
+	border: 1px solid #2563eb;
+	color: #2563eb;
+}
+
+.btn-edit-room:hover {
+	background: #eff6ff;
+}
+
+.btn-delete-room {
+	border: 1px solid #ef4444;
+	color: #ef4444;
+}
+
+.btn-delete-room:hover {
+	background: #fef2f2;
+}
+
+/* FORMULARIO EDICIÓN */
+
+.edit-panel h2 {
+	font-weight: 900;
+	margin-bottom: 20px;
+}
+
+.edit-panel label {
+	font-weight: 700;
+	margin-bottom: 7px;
+	color: #334155;
+	font-size: 0.92rem;
+}
+
+.form-control,
+.form-select {
+	border-radius: 12px;
+	min-height: 46px;
+	border-color: #cbd5e1;
+}
+
+.form-control:focus,
+.form-select:focus {
+	border-color: #2563eb;
+	box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+textarea.form-control {
+	resize: vertical;
+}
+
+.edit-image-preview {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(115px, 1fr));
+	gap: 12px;
+	margin: 12px 0;
+}
+
+.edit-image-item {
+	position: relative;
+	width: 100%;
+	height: 92px;
+}
+
+.edit-image-item img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: 12px;
+	background: #e2e8f0;
+}
+
+.remove-image {
+	position: absolute;
+	top: -8px;
+	right: -8px;
+	width: 26px;
+	height: 26px;
+	border-radius: 50%;
+	border: none;
+	background: #ef4444;
+	color: white;
+	font-weight: 900;
+	cursor: pointer;
+	box-shadow: 0 6px 14px rgba(239, 68, 68, 0.25);
+}
+
+.add-image-box {
+	width: 160px;
+	min-height: 96px;
+	border: 2px dashed #cbd5e1;
+	border-radius: 14px;
+	background: #f8fafc;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 8px;
+	color: #2563eb;
+	font-weight: 800;
+	cursor: pointer;
+	transition: 0.2s ease;
+}
+
+.add-image-box:hover {
+	background: #eff6ff;
+	border-color: #2563eb;
+}
+
+.services-checks {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+	gap: 12px;
+	margin-top: 10px;
+}
+
+.services-checks label {
+	display: flex;
+	align-items: center;
+	gap: 9px;
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	padding: 11px 13px;
+	margin: 0;
+	cursor: pointer;
+}
+
+.services-checks input {
+	accent-color: #2563eb;
+}
+
+.edit-actions {
+	display: flex;
+	justify-content: center;
+	gap: 14px;
+	margin-top: 26px;
+	flex-wrap: wrap;
+}
+
+.btn-save-room,
+.btn-cancel-room {
+	border-radius: 12px;
+	padding: 13px 34px;
+	font-weight: 900;
+	transition: 0.2s ease;
+}
+
+.btn-save-room {
+	border: none;
+	background: #2563eb;
+	color: white;
+}
+
+.btn-save-room:hover {
+	background: #1d4ed8;
+}
+
+.btn-cancel-room {
+	border: 1px solid #cbd5e1;
+	background: white;
+	color: #334155;
+}
+
+.btn-cancel-room:hover {
+	background: #f8fafc;
+}
+
+/* TABS DETALLES / SOLICITUDES */
+
+.tabs {
+	display: flex;
+	gap: 20px;
+	border-bottom: 1px solid #e2e8f0;
+	padding-bottom: 12px;
+	margin-bottom: 22px;
+	overflow-x: auto;
+}
+
+.tab-btn {
+	border: none;
+	background: transparent;
+	font-size: 1.25rem;
+	font-weight: 900;
+	color: #94a3b8;
+	padding: 0 0 12px;
+	white-space: nowrap;
+}
+
+.active-tab {
+	color: #0f172a;
+	border-bottom: 3px solid #2563eb;
+}
+
+.details-content {
+	padding: 10px 0;
+}
+
+.details-content h2 {
+	font-size: 1.55rem;
+	font-weight: 900;
+}
+
+.details-content h2 i {
+	color: #2563eb;
+	margin-right: 8px;
+}
+
+.details-content p {
+	font-weight: 600;
+	color: #64748b;
+	margin: 18px 0;
+}
+
+.details-content li {
+	margin-bottom: 12px;
+	color: #334155;
+	font-weight: 600;
+	line-height: 1.5;
+}
+
+/* SOLICITUDES */
+
+.request-item {
+	display: grid;
+	grid-template-columns: 60px minmax(140px, 180px) 1fr auto auto;
+	align-items: center;
+	gap: 16px;
+	padding: 18px 0;
+	border-bottom: 1px solid #e5e7eb;
+}
+
+.request-item:last-child {
+	border-bottom: none;
+}
+
+.request-item img {
+	width: 58px;
+	height: 58px;
+	border-radius: 50%;
+	object-fit: cover;
+	background: #e2e8f0;
+}
+
+.request-item h4 {
+	font-size: 1rem;
+	font-weight: 900;
+	margin: 0;
+}
+
+.request-item p {
+	margin: 0;
+	color: #64748b;
+	font-weight: 600;
+}
+
+.request-description {
+	color: #334155 !important;
+}
+
+.btn-accept,
+.btn-reject {
+	border-radius: 10px;
+	padding: 9px 13px;
+	font-weight: 900;
+	background: white;
+	transition: 0.2s ease;
+}
+
+.btn-accept {
+	border: 1px solid #22c55e;
+	color: #16a34a;
+}
+
+.btn-accept:hover,
+.btn-accept.accepted {
+	background: #dcfce7;
+	color: #16a34a;
+}
+
+.btn-reject {
+	border: 1px solid #ef4444;
+	color: #ef4444;
+}
+
+.btn-reject:hover,
+.btn-reject.rejected {
+	background: #fee2e2;
+	color: #ef4444;
+}
+
+/* VERIFICACIÓN */
+
+#verificationSection {
+	border-radius: 14px;
+}
+
+.edit-panel[style] {
+	border: 1px solid #e2e8f0 !important;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+	border-radius: 22px !important;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+	.room-card {
+		grid-template-columns: minmax(260px, 330px) 1fr;
+	}
+
+	.owner-actions {
+		grid-column: 1 / -1;
+		flex-direction: row;
+	}
+
+	.btn-edit-room,
+	.btn-delete-room {
+		width: auto;
+		flex: 1;
+	}
+
+	.request-item {
+		grid-template-columns: 60px 1fr;
+		align-items: start;
+	}
+
+	.request-description,
+	.btn-accept,
+	.btn-reject {
+		grid-column: 2 / -1;
+	}
+
+	.btn-accept,
+	.btn-reject {
+		width: 100%;
+	}
+}
+
+@media (max-width: 768px) {
+	.edit-room-page {
+		padding: 22px 16px 50px;
+	}
+
+	.room-card,
+	.edit-panel,
+	.requests-card {
+		padding: 20px;
+		border-radius: 20px;
+	}
+
+	.room-card {
+		grid-template-columns: 1fr;
+		gap: 22px;
+	}
+
+	.room-main-img {
+		height: 300px;
+	}
+
+	.owner-actions {
+		flex-direction: column;
+	}
+
+	.btn-edit-room,
+	.btn-delete-room {
+		width: 100%;
+	}
+
+	.edit-actions {
+		flex-direction: column;
+	}
+
+	.btn-save-room,
+	.btn-cancel-room {
+		width: 100%;
+	}
+
+	.tabs {
+		gap: 18px;
+	}
+
+	.tab-btn {
+		font-size: 1.05rem;
+	}
+
+	.request-item {
+		grid-template-columns: 54px 1fr;
+		gap: 12px;
+	}
+
+	.request-item img {
+		width: 52px;
+		height: 52px;
+	}
+}
+
+@media (max-width: 480px) {
+	.edit-room-page > h1 {
+		font-size: 1.7rem;
+	}
+
+	.room-main-img {
+		height: 240px;
+	}
+
+	.thumbnail-list {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.edit-image-preview {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.add-image-box {
+		width: 100%;
+	}
+
+	.services-checks {
+		grid-template-columns: 1fr;
+	}
+
+	.services span {
+		width: 100%;
+		text-align: center;
+	}
+
+	.location,
+	.features {
+		font-size: 0.9rem;
+	}
+}

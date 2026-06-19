@@ -1,0 +1,105 @@
+.room-card-component{
+    width:100%;
+    max-width:420px;
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 22px rgba(0,0,0,.10);
+}
+
+.room-card-image{
+    position:relative;
+    height:230px;
+}
+
+.room-card-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.room-status{
+    position:absolute;
+    top:18px;
+    right:18px;
+    background:#22c55e;
+    color:white;
+    padding:12px 20px;
+    border-radius:8px;
+    font-size:1.2rem;
+    font-weight:800;
+}
+
+.room-card-body{
+    padding:22px;
+}
+
+.room-card-body h3{
+    font-size:1.55rem;
+    font-weight:800;
+    margin-bottom:8px;
+    color:#111827;
+}
+
+.room-price{
+    font-size:1.5rem;
+    font-weight:900;
+    color:#1f2937;
+    margin-bottom:12px;
+}
+
+.room-description{
+    color:#374151;
+    font-size:1.05rem;
+    line-height:1.5;
+}
+
+.room-services{
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px 18px;
+    margin:18px 0;
+}
+
+.room-services span{
+    display:flex;
+    align-items:center;
+    gap:7px;
+    font-weight:700;
+    color:#374151;
+}
+
+.room-services i{
+    font-size:1.25rem;
+    color:#2563eb;
+}
+
+.room-verified{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:#dcfce7;
+    color:#16a34a;
+    padding:8px 14px;
+    border-radius:20px;
+    font-weight:800;
+    margin-top:5px;
+}
+
+.btn-room-detail{
+    display:block;
+    width:100%;
+    background:#0057e7;
+    color:white;
+    text-align:center;
+    text-decoration:none;
+    padding:15px;
+    border-radius:10px;
+    font-size:1.35rem;
+    font-weight:800;
+}
+
+.btn-room-detail:hover{
+    background:#0047c7;
+    color:white;
+}

@@ -1,0 +1,74 @@
+<nav class="navbar-user">
+	<div class="navbar-user-container">
+		<a
+			href="/index.html"
+			class="navbar-user-logo">
+			FIND<span>🏠</span>ROOMIE
+		</a>
+
+		<div class="navbar-user-links">
+			<a href="/index.html">Inicio</a>
+			<a href="/pages/rooms/create-room.html">Publicar anuncio</a>
+			<a href="/pages/rooms/my-rooms.html">Mis anuncios</a>
+			<a href="/pages/requests/requests.html">Solicitudes</a>
+		</div>
+
+		<div class="navbar-user-actions">
+			<div class="profile-dropdown">
+				<button
+					class="profile-button"
+					id="profileButton"
+					type="button">
+					<img
+						id="navbarUserImage"
+						src=""
+						alt="Foto de perfil" />
+					<i class="fa-solid fa-chevron-down"></i>
+				</button>
+
+				<div
+					class="profile-menu"
+					id="profileMenu">
+					<a href="/pages/profile/profile.html?me=1">
+						<i class="fa-regular fa-user"></i>
+						Mi perfil
+					</a>
+
+					<a href="/pages/profile/edit-profile.html">
+						<i class="fa-solid fa-pen"></i>
+						Editar perfil
+					</a>
+
+					<a href="/pages/admin/dashboard.html">
+						<i class="fa-solid fa-shield-halved"></i>
+						Administración
+					</a>
+
+					<button
+						id="logoutButton"
+						type="button">
+						<i class="fa-solid fa-arrow-right-from-bracket"></i>
+						Cerrar sesión
+					</button>
+				</div>
+			</div>
+
+			<button
+				id="navbarUserToggle"
+				class="navbar-user-toggle"
+				type="button"
+				aria-label="Abrir menú">
+				<i class="fa-solid fa-bars"></i>
+			</button>
+		</div>
+	</div>
+
+	<div
+		id="navbarUserMobileMenu"
+		class="navbar-user-mobile-menu">
+		<a href="/index.html">Inicio</a>
+		<a href="/pages/rooms/create-room.html">Publicar anuncio</a>
+		<a href="/pages/rooms/my-rooms.html">Mis anuncios</a>
+		<a href="/pages/requests/requests.html">Solicitudes</a>
+	</div>
+</nav>

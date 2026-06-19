@@ -1,0 +1,156 @@
+body {
+	background: #f5f7fb !important;
+	font-family: 'Segoe UI', sans-serif;
+	color: #0f172a;
+}
+
+main.container {
+	max-width: 1050px;
+}
+
+.requests-header {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 22px;
+	padding: 26px 28px;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+	margin-bottom: 24px;
+}
+
+.requests-header h1 {
+	font-weight: 800;
+	margin: 0;
+	color: #0f172a;
+}
+
+.requests-header p {
+	margin: 6px 0 0;
+	color: #64748b;
+	font-size: 0.95rem;
+	font-weight: 500;
+}
+
+.nav-tabs {
+	border-bottom: none;
+	gap: 12px;
+}
+
+.nav-tabs .nav-link {
+	border: 1px solid #e2e8f0;
+	background: #ffffff;
+	color: #475569;
+	border-radius: 14px;
+	font-weight: 700;
+	padding: 12px 18px;
+	box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.nav-tabs .nav-link.active {
+	background: #2563eb;
+	color: #ffffff;
+	border-color: #2563eb;
+}
+
+#requestsContent .card {
+	border: 1px solid #e2e8f0;
+	border-radius: 18px;
+	overflow: hidden;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06) !important;
+	transition: 0.2s ease;
+}
+
+#requestsContent .card:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 14px 32px rgba(15, 23, 42, 0.1) !important;
+}
+
+#requestsContent .card-title {
+	font-size: 1.05rem;
+	font-weight: 800;
+	color: #0f172a;
+}
+
+#requestsContent .card-body {
+	padding: 18px;
+}
+
+#requestsContent img {
+	background: #e2e8f0;
+}
+
+#requestsContent .badge {
+	border-radius: 999px;
+	padding: 7px 10px;
+	font-weight: 700;
+}
+
+#requestsContent .btn {
+	border-radius: 11px;
+	font-weight: 700;
+	padding: 8px 12px;
+}
+
+#sentList > p,
+#receivedList > p {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 18px;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+	margin: 0;
+}
+
+#sentList .text-muted,
+#receivedList .text-muted {
+	color: #64748b !important;
+}
+
+#sentList .card .row {
+	min-height: 145px;
+}
+
+#sentList .card img {
+	width: 100%;
+	min-height: 145px;
+}
+
+#receivedList .card img {
+	border: 2px solid #e2e8f0;
+}
+
+.alert {
+	border-radius: 14px;
+	font-weight: 600;
+}
+
+@media (max-width: 768px) {
+	main.container {
+		padding-left: 18px;
+		padding-right: 18px;
+	}
+
+	.requests-header {
+		padding: 22px;
+		border-radius: 18px;
+	}
+
+	.nav-tabs {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+	}
+
+	.nav-tabs .nav-link {
+		width: 100%;
+		font-size: 0.9rem;
+		padding: 11px 12px;
+	}
+
+	#sentList .card .row {
+		min-height: auto;
+	}
+
+	#sentList .card img {
+		height: 190px !important;
+		max-height: none !important;
+		border-radius: 18px 18px 0 0 !important;
+	}
+}
