@@ -1,10 +1,10 @@
 /**
- * Navbar para sesión iniciada.
- * Inyecta el componente, muestra datos del usuario, gestiona logout,
- * dropdown de perfil y menú móvil.
+ * Navbar dinámico según autenticación y rol.
  */
+
 document.addEventListener('DOMContentLoaded', async () => {
 	const container = document.getElementById('navbar-container');
+
 	if (!container) return;
 
 	try {
@@ -15,6 +15,43 @@ document.addEventListener('DOMContentLoaded', async () => {
 		return;
 	}
 
+	const user = window.Auth?.getCurrentUser();
+
+	const isLoggedIn = Boolean(user);
+	const isAdmin = user?.role === 'admin';
+
+	// ==========================
+	// Mostrar / ocultar opciones
+	// ==========================
+
+	document.querySelectorAll('.auth-required').forEach(element => {
+		if (!isLoggedIn) {
+			element.remove();
+		}
+	});
+
+	document.querySelectorAll('.guest-only').forEach(element => {
+		if (isLoggedIn) {
+			element.remove();
+		}
+	});
+
+	document.querySelectorAll('.admin-only').forEach(element => {
+		if (!isAdmin) {
+			element.remove();
+		}
+	});
+
+	// ==========================
+	// Si no hay sesión termina aquí
+	// ==========================
+
+	if (!isLoggedIn) return;
+
+	// ==========================
+	// Elementos autenticados
+	// ==========================
+
 	const profileButton = document.getElementById('profileButton');
 	const profileMenu = document.getElementById('profileMenu');
 	const logoutButton = document.getElementById('logoutButton');
@@ -22,8 +59,6 @@ document.addEventListener('DOMContentLoaded', async () => {
 
 	const navbarUserToggle = document.getElementById('navbarUserToggle');
 	const navbarUserMobileMenu = document.getElementById('navbarUserMobileMenu');
-
-	const user = window.Auth?.getCurrentUser();
 
 	if (userImage) {
 		window.Utils?.setImageWithFallback(userImage, user?.profileImage?.url, window.Utils?.USER_FALLBACK);
@@ -34,7 +69,9 @@ document.addEventListener('DOMContentLoaded', async () => {
 			event.stopPropagation();
 
 			profileMenu.classList.toggle('active');
+
 			navbarUserMobileMenu?.classList.remove('active');
+
 			resetMobileIcon(navbarUserToggle);
 		});
 	}
@@ -44,6 +81,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 			event.stopPropagation();
 
 			navbarUserMobileMenu.classList.toggle('active');
+
 			profileMenu?.classList.remove('active');
 
 			const icon = navbarUserToggle.querySelector('i');
@@ -59,13 +97,17 @@ document.addEventListener('DOMContentLoaded', async () => {
 
 		if (!clickedInsideNavbar) {
 			profileMenu?.classList.remove('active');
+
 			navbarUserMobileMenu?.classList.remove('active');
+
 			resetMobileIcon(navbarUserToggle);
 		}
 	});
 
 	if (logoutButton) {
-		logoutButton.addEventListener('click', () => window.Auth.logout());
+		logoutButton.addEventListener('click', () => {
+			window.Auth.logout();
+		});
 	}
 });
 

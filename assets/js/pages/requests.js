@@ -98,6 +98,43 @@ function renderSent(requests) {
 				? window.Utils.escapeHtml(`${receiver.firstName} ${receiver.lastName}`)
 				: 'Anunciante';
 
+			const contactCard =
+				r.status === 'accepted'
+					? `
+		<div class="alert alert-success mt-3 mb-0">
+			<h6 class="fw-bold mb-2">
+				<i class="fa-solid fa-circle-check me-1"></i>
+				Solicitud aceptada
+			</h6>
+
+			<p class="mb-2">
+				Ya puedes comunicarte directamente con el anunciante.
+			</p>
+
+			<p class="mb-2">
+				<strong>Teléfono:</strong>
+				${receiver?.phone || 'No registrado'}
+			</p>
+
+			${
+				receiver?.phone
+					? `
+				<a
+					href="https://wa.me/51${receiver.phone}?text=Hola,%20vi%20tu%20habitación%20en%20FindARoomie%20y%20mi%20solicitud%20fue%20aceptada."
+					target="_blank"
+					class="btn btn-success btn-sm">
+
+					<i class="fa-brands fa-whatsapp"></i>
+					Hablar por WhatsApp
+
+				</a>
+				`
+					: ''
+			}
+		</div>
+`
+					: '';
+
 			return `
         <div class="card mb-3 shadow-sm">
             <div class="row g-0">
@@ -116,6 +153,7 @@ function renderSent(requests) {
                         <p class="small mb-1">Para: <strong>${receiverName}</strong></p>
                         ${r.message ? `<p class="small text-muted fst-italic">"${window.Utils.escapeHtml(r.message)}"</p>` : ''}
                         <p class="small text-muted mb-0">${formatDate(r.createdAt)}</p>
+												${contactCard}
                     </div>
                 </div>
             </div>
@@ -146,6 +184,16 @@ function renderReceived(requests) {
 			const verified =
 				sender?.identityVerificationStatus === 'approved'
 					? '<span class="badge bg-success ms-1"><i class="fa-solid fa-check"></i> Verificado</span>'
+					: '';
+
+			const acceptedInfo =
+				r.status === 'accepted'
+					? `
+		<div class="alert alert-info mt-3 mb-0">
+			<i class="fa-solid fa-phone me-1"></i>
+			Tu solicitud fue aceptada y tu número de teléfono ya fue compartido con el interesado para que puedan comunicarse.
+		</div>
+`
 					: '';
 
 			const actions =
@@ -179,6 +227,7 @@ function renderReceived(requests) {
                 ${r.message ? `<p class="small text-muted fst-italic mb-1">"${window.Utils.escapeHtml(r.message)}"</p>` : ''}
                 <p class="small text-muted mb-0">${formatDate(r.createdAt)}</p>
                 ${actions}
+								${acceptedInfo}
             </div>
         </div>`;
 		})

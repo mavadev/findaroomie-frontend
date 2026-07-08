@@ -1,0 +1,133 @@
+body {
+	background: #f5f7fb !important;
+	font-family: 'Segoe UI', sans-serif;
+	color: #0f172a;
+}
+
+.admin-dashboard {
+	max-width: 1180px;
+}
+
+.dashboard-header {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 22px;
+	padding: 26px 28px;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+	margin-bottom: 24px;
+}
+
+.dashboard-header h1 {
+	font-weight: 900;
+	margin: 0;
+}
+
+.dashboard-header p {
+	margin: 6px 0 0;
+	color: #64748b;
+	font-weight: 500;
+}
+
+.summary-card {
+	border-radius: 22px;
+	padding: 26px;
+	color: white;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.summary-card p {
+	margin: 0;
+	font-weight: 700;
+	opacity: 0.9;
+}
+
+.summary-card h2 {
+	font-weight: 900;
+	font-size: 2.2rem;
+	margin: 5px 0 0;
+}
+
+.summary-card i {
+	font-size: 2.5rem;
+	opacity: 0.85;
+}
+
+.summary-users {
+	background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+.summary-rooms {
+	background: linear-gradient(135deg, #16a34a, #15803d);
+}
+
+.chart-card,
+.admin-links-card {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 22px;
+	padding: 24px;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+	height: 100%;
+}
+
+.chart-card h3,
+.admin-links-card h3 {
+	font-size: 1.15rem;
+	font-weight: 900;
+	margin-bottom: 20px;
+}
+
+.admin-module-card {
+	display: block;
+	height: 100%;
+	text-decoration: none;
+	color: #0f172a;
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 18px;
+	padding: 22px;
+	transition: 0.2s ease;
+}
+
+.admin-module-card:hover {
+	transform: translateY(-3px);
+	background: #eff6ff;
+	border-color: #bfdbfe;
+}
+
+.admin-module-card i {
+	font-size: 2rem;
+	margin-bottom: 14px;
+}
+
+.admin-module-card h5 {
+	font-weight: 900;
+	margin-bottom: 8px;
+}
+
+.admin-module-card p {
+	color: #64748b;
+	font-size: 0.9rem;
+	margin: 0;
+	font-weight: 600;
+}
+
+@media (max-width: 768px) {
+	.dashboard-header,
+	.chart-card,
+	.admin-links-card,
+	.summary-card {
+		border-radius: 18px;
+	}
+
+	.summary-card {
+		padding: 22px;
+	}
+
+	.summary-card h2 {
+		font-size: 1.8rem;
+	}
+}

@@ -8,12 +8,39 @@
 
 		<div class="navbar-user-links">
 			<a href="/index.html">Inicio</a>
-			<a href="/pages/rooms/create-room.html">Publicar anuncio</a>
-			<a href="/pages/rooms/my-rooms.html">Mis anuncios</a>
-			<a href="/pages/requests/requests.html">Solicitudes</a>
+
+			<a
+				class="auth-required"
+				href="/pages/rooms/create-room.html">
+				Publicar anuncio
+			</a>
+
+			<a
+				class="auth-required"
+				href="/pages/rooms/my-rooms.html">
+				Mis anuncios
+			</a>
+
+			<a
+				class="auth-required"
+				href="/pages/requests/requests.html">
+				Solicitudes
+			</a>
+
+			<a
+				class="guest-only"
+				href="/pages/auth/login.html">
+				Iniciar sesión
+			</a>
+
+			<a
+				class="guest-only"
+				href="/pages/auth/register.html">
+				Registrarse
+			</a>
 		</div>
 
-		<div class="navbar-user-actions">
+		<div class="navbar-user-actions auth-required">
 			<div class="profile-dropdown">
 				<button
 					class="profile-button"
@@ -23,6 +50,7 @@
 						id="navbarUserImage"
 						src=""
 						alt="Foto de perfil" />
+
 					<i class="fa-solid fa-chevron-down"></i>
 				</button>
 
@@ -39,7 +67,9 @@
 						Editar perfil
 					</a>
 
-					<a href="/pages/admin/dashboard.html">
+					<a
+						class="admin-only"
+						href="/pages/admin/dashboard.html">
 						<i class="fa-solid fa-shield-halved"></i>
 						Administración
 					</a>
@@ -67,8 +97,41 @@
 		id="navbarUserMobileMenu"
 		class="navbar-user-mobile-menu">
 		<a href="/index.html">Inicio</a>
-		<a href="/pages/rooms/create-room.html">Publicar anuncio</a>
-		<a href="/pages/rooms/my-rooms.html">Mis anuncios</a>
-		<a href="/pages/requests/requests.html">Solicitudes</a>
+
+		<a
+			class="auth-required"
+			href="/pages/rooms/create-room.html">
+			Publicar anuncio
+		</a>
+
+		<a
+			class="auth-required"
+			href="/pages/rooms/my-rooms.html">
+			Mis anuncios
+		</a>
+
+		<a
+			class="auth-required"
+			href="/pages/requests/requests.html">
+			Solicitudes
+		</a>
+
+		<a
+			class="guest-only"
+			href="/pages/auth/login.html">
+			Iniciar sesión
+		</a>
+
+		<a
+			class="guest-only"
+			href="/pages/auth/register.html">
+			Registrarse
+		</a>
+
+		<a
+			class="admin-only"
+			href="/pages/admin/dashboard.html">
+			Administración
+		</a>
 	</div>
 </nav>
