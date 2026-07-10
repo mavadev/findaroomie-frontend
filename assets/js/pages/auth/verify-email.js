@@ -1,10 +1,10 @@
-const VERIFY_EMAIL_URL = 'http://localhost:4000/api/auth/verify-email';
+const VERIFY_EMAIL_URL = window.APP_CONFIG.API_URL + '/auth/verify-email';
 const verifyForm = document.getElementById('verifyForm');
 const codeInputs = document.querySelectorAll('.code-input');
 const verifyButton = document.getElementById('verifyButton');
 const verifyAlert = document.getElementById('verifyAlert');
 
-const RESEND_VERIFY_EMAIL_URL = 'http://localhost:4000/api/auth/resend-email-verification-code';
+const RESEND_VERIFY_EMAIL_URL = window.APP_CONFIG.API_URL + '/auth/resend-email-verification-code';
 const resendButton = document.getElementById('resendButton');
 
 document.addEventListener('DOMContentLoaded', () => {

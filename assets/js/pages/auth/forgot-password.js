@@ -1,4 +1,4 @@
-const FORGOT_PASSWORD_URL = 'http://localhost:4000/api/auth/forgot-password';
+const FORGOT_PASSWORD_URL = window.APP_CONFIG.API_URL + '/auth/forgot-password';
 
 const forgotForm = document.getElementById('forgotForm');
 const emailInput = document.getElementById('email');

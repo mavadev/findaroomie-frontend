@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:4000/api';
+const API_URL = window.APP_CONFIG.API_URL;
 
 const registerForm = document.getElementById('registerForm');
 const firstNameInput = document.getElementById('firstName');

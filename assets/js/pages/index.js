@@ -1,5 +1,5 @@
 // URL DE NUESTRO BACKEND (API)
-const API_URL = 'http://localhost:4000/api';
+const API_URL = window.APP_CONFIG.API_URL;
 
 // ELEMENTOS QUE SE MODIFICARAN
 const roomsContainer = document.getElementById('roomsContainer');

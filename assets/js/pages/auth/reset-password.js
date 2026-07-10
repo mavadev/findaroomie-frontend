@@ -1,4 +1,4 @@
-const RESET_PASSWORD_URL = 'http://localhost:4000/api/auth/reset-password';
+const RESET_PASSWORD_URL = window.APP_CONFIG.API_URL + '/auth/reset-password';
 
 const resetForm = document.getElementById('resetForm');
 const codeInputs = document.querySelectorAll('.code-input');

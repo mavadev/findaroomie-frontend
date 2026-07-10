@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:4000/api';
+const API_URL = window.APP_CONFIG.API_URL;
 
 document.addEventListener('DOMContentLoaded', async () => {
 	if (!window.Auth.requireAuth()) return;
