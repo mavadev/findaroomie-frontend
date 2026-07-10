@@ -10,7 +10,7 @@
  * Lanza un Error con el mensaje devuelto por el backend cuando la respuesta no es OK.
  */
 const Api = (() => {
-	const BASE_URL = 'http://localhost:4000/api';
+	const BASE_URL = window.APP_CONFIG.API_URL;
 
 	function buildHeaders(extra = {}, auth = false) {
 		const headers = { ...extra };
