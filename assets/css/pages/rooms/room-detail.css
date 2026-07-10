@@ -69,6 +69,31 @@ body {
 	margin-left: 8px;
 }
 
+.clickable-owner {
+	cursor: pointer;
+	transition: 0.2s ease;
+}
+
+.clickable-owner:hover {
+	transform: translateY(-2px);
+	border-color: #bfdbfe;
+	background: #f8fafc;
+}
+
+.owner-profile-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	margin-left: 10px;
+	color: #2563eb;
+	font-size: 0.8rem;
+	font-weight: 800;
+}
+
+.owner-profile-link i {
+	font-size: 0.7rem;
+}
+
 /* CARD PRINCIPAL */
 
 .room-card {

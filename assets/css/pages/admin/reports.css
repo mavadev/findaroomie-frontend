@@ -141,3 +141,44 @@ main.container {
 		flex-wrap: wrap;
 	}
 }
+
+.user-link {
+	color: #2563eb;
+	font-weight: 800;
+	text-decoration: none;
+}
+
+.user-link:hover {
+	text-decoration: underline;
+}
+
+.report-description {
+	max-width: 330px;
+	line-height: 1.5;
+	color: #475569;
+}
+
+.evidence-img {
+	width: 78px;
+	height: 58px;
+	object-fit: cover;
+	border-radius: 10px;
+	border: 1px solid #e2e8f0;
+	transition: 0.2s ease;
+}
+
+.evidence-img:hover {
+	transform: scale(1.04);
+	border-color: #2563eb;
+}
+
+.report-actions {
+	display: flex;
+	flex-direction: column;
+	gap: 7px;
+	min-width: 150px;
+}
+
+.report-actions .btn {
+	width: 100%;
+}

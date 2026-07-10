@@ -61,9 +61,8 @@ document.addEventListener('DOMContentLoaded', async () => {
 	const navbarUserMobileMenu = document.getElementById('navbarUserMobileMenu');
 
 	if (userImage) {
-		window.Utils?.setImageWithFallback(userImage, user?.profileImage?.url, window.Utils?.USER_FALLBACK);
+		updateNavbarUserImage(user?.profileImage?.url);
 	}
-
 	if (profileButton && profileMenu) {
 		profileButton.addEventListener('click', event => {
 			event.stopPropagation();
@@ -118,3 +117,13 @@ function resetMobileIcon(button) {
 		icon.className = 'fa-solid fa-bars';
 	}
 }
+
+function updateNavbarUserImage(imageUrl) {
+	const userImage = document.getElementById('navbarUserImage');
+
+	if (!userImage) return;
+
+	window.Utils?.setImageWithFallback(userImage, imageUrl, window.Utils?.USER_FALLBACK);
+}
+
+window.updateNavbarUserImage = updateNavbarUserImage;

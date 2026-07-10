@@ -42,8 +42,10 @@ function renderRoom(room) {
 function renderOwner(owner) {
 	if (!owner) return;
 
+	const ownerId = owner._id || owner.id;
+	const ownerSummary = document.getElementById('ownerSummary');
+
 	document.getElementById('ownerName').textContent = `${owner.firstName} ${owner.lastName}`;
-	document.getElementById('ownerAge').textContent = '';
 
 	window.Utils.setImageWithFallback(
 		document.getElementById('ownerImage'),
@@ -53,6 +55,14 @@ function renderOwner(owner) {
 
 	if (owner.identityVerificationStatus === 'approved') {
 		document.getElementById('ownerVerified').classList.remove('d-none');
+	}
+
+	if (ownerSummary && ownerId) {
+		ownerSummary.classList.add('clickable-owner');
+
+		ownerSummary.addEventListener('click', () => {
+			window.location.href = `/pages/profile/profile.html?id=${ownerId}`;
+		});
 	}
 }
 

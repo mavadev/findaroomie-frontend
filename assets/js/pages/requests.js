@@ -98,6 +98,7 @@ function renderSent(requests) {
 				? window.Utils.escapeHtml(`${receiver.firstName} ${receiver.lastName}`)
 				: 'Anunciante';
 
+			console.log({ receiver });
 			const contactCard =
 				r.status === 'accepted'
 					? `
